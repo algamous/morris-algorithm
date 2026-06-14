@@ -73,7 +73,7 @@ void MorrisBinaryTreeTraversal(tNode* pNode)
             }
             else
             {
-                // *ppRightmostNode == pNode. Second visit of pNode.
+                // pRightmostNode->pR == pNode. Second visit of pNode.
                 pRightmostNode->pR = nullptr;
             }
         }
